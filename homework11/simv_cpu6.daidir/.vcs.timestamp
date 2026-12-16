@@ -1,0 +1,155 @@
+0
+61
++itf+/usr/local/synopsys/vcs_2022.06/linux64/lib/vcsdp_lite.tab
++libext+.v
++lint=CAWM-L
++lint=ERASM-L
++lint=FIAAS
++lint=IRIMW
++lint=PCWM
++lint=UV
++v2k
++vcs+lic+wait
++vcsd1
++vpi
++warn=all
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/usr/local/synopsys/vcs_2022.06/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -Wl,--no-as-needed -rdynamic
+-Mloader=gcc
+-Mobjects= /usr/local/synopsys/vcs_2022.06/linux64/lib/libvirsim.so /usr/local/synopsys/vcs_2022.06/linux64/lib/liberrorinf.so /usr/local/synopsys/vcs_2022.06/linux64/lib/libsnpsmalloc.so /usr/local/synopsys/vcs_2022.06/linux64/lib/libvfs.so
+-Mout=simv_cpu6
+-Msaverestoreobj=/usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/usr/local/synopsys/vcs_2022.06/include
+-Mxllcflags=
+-P
+-Xufe=2steps
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-o simv_cpu6
+-picarchive
+-sverilog
+-timescale=1ps/1ps
+-top
+/usr/local/synopsys/vcs_2022.06/linux64/bin/vcs1
+top_cpu6
+simv_cpu6
+/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/verdi.tab
+pipe_id_ex.sv
+forward.sv
+cam.sv
+regfile.sv
+ca_ctrl.sv
+instr_reg.sv
+cpu6.sv
+top_cpu6.sv
+alu.sv
+pipe_ex_mem.sv
+pc.sv
+pipe_mem_wb.sv
+equality.sv
+memory.sv
+57
+XDG_SESSION_ID=21034
+XDG_RUNTIME_DIR=/run/user/2419321
+VSCODE_NONCE=7aa3c637-a2e4-4ef1-b0c2-b60c305c53a4
+VSCODE_IPC_HOOK_CLI=/run/user/2419321/vscode-ipc-18261c43-47e3-40c5-98c2-228f087de743.sock
+VSCODE_GIT_IPC_HANDLE=/run/user/2419321/vscode-git-7201492347.sock
+VSCODE_GIT_ASKPASS_NODE=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/node
+VSCODE_GIT_ASKPASS_MAIN=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1/
+VENDOR=unknown
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/usr/local/synopsys/vcs_2022.06/
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/usr/local/synopsys/vcs_2022.06/linux64
+TERM_PROGRAM_VERSION=1.149.0
+TERM_PROGRAM=vscode
+SYNOPSYS=/usr/local/synopsys/starrc_2015.06/linux64/syn/
+SSH_CONNECTION=73.158.208.24 57916 149.169.31.4 22
+SSH_CLIENT=73.158.208.24 57916 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_CLANG_PATH=/usr/local/synopsys/vcs_2022.06//linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SIM_ENGINE=synopsys
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+OVA_UUM=0
+OS_LDFLAGS=
+OSTYPE=linux
+MMSIM=/usr/local/cadence/MMSIM141
+MFLAGS=
+MAKE_TERMOUT=/dev/pts/0
+MAKE_TERMERR=/dev/pts/0
+MAKELEVEL=1
+MAKEFLAGS=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+KRB5CCNAME=KEYRING:persistent:2419321
+IC=/usr/local/cadence/IC617
+HOSTTYPE=x86_64-linux
+GROUP=askwon
+GIT_ASKPASS=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-fd90a6deb021003d28f232fd2199a70348aa3d28/server/extensions/git/dist/askpass.sh
+DEBUGINFOD_URLS=https://debuginfod.centos.org/
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/2419321/bus
+COLORTERM=truecolor
+CDS_LOAD_ENV=addCWD
+CDS_LIC_FILE=5280@enlicense4.eas.asu.edu
+CDS_INST_DIR=/usr/local/cadence
+CDS=/usr/local/cadence
+CDK_DIR=/usr/local/cadence/NCSU/ncsu-cdk-1.6.0.beta
+0
+0
+24
+1796184916 memory_defines.vh
+1796184916 memory_params.vh
+1796611126 cpu_params.vh
+1796606871 instr_reg_params.vh
+1796277267 common.vh
+1796184916 regfile_defines.vh
+1796184916 regfile_params.vh
+1796184916 cam_params.vh
+1796184918 memory.sv
+1796184917 equality.sv
+1796630267 pipe_mem_wb.sv
+1796761773 pc.sv
+1796630132 pipe_ex_mem.sv
+1796761670 alu.sv
+1796763268 top_cpu6.sv
+1796630499 cpu6.sv
+1796668844 instr_reg.sv
+1796184917 ca_ctrl.sv
+1796761589 regfile.sv
+1796184917 cam.sv
+1796184917 forward.sv
+1796628946 pipe_id_ex.sv
+1673520352 /usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/verdi.tab
+1674705950 /usr/local/synopsys/vcs_2022.06/linux64/lib/vcsdp_lite.tab
+4
+1674707991 /usr/local/synopsys/vcs_2022.06/linux64/lib/libvirsim.so
+1674707009 /usr/local/synopsys/vcs_2022.06/linux64/lib/liberrorinf.so
+1674706922 /usr/local/synopsys/vcs_2022.06/linux64/lib/libsnpsmalloc.so
+1674707006 /usr/local/synopsys/vcs_2022.06/linux64/lib/libvfs.so
+1796763441 simv_cpu6.daidir
+-1 partitionlib

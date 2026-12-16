@@ -1,0 +1,71 @@
+
+Warning-[LNX_OS_VERUN] Unsupported Linux version
+  Linux version 'Rocky Linux release 8.10 (Green Obsidian)' is not supported 
+  on 'x86_64' officially, assuming linux compatibility by default. Set 
+  VCS_ARCH_OVERRIDE to linux or suse32 to override.
+  Please refer to release notes for information on supported platforms.
+
+*** Using loader gcc instead of cc ...
+                         Chronologic VCS (TM)
+      Version T-2022.06-SP2-1_Full64 -- Sat Oct 31 17:01:30 2026
+
+                    Copyright (c) 1991 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'regfile.sv'
+Parsing included file 'regfile_params.vh'.
+Parsing included file 'regfile_defines.vh'.
+Back to file 'regfile_params.vh'.
+Back to file 'regfile.sv'.
+Parsing design file 'instr_reg.sv'
+Parsing included file 'common.vh'.
+Back to file 'instr_reg.sv'.
+Parsing included file 'instr_reg_params.vh'.
+Back to file 'instr_reg.sv'.
+Parsing design file 'cpu3.sv'
+Parsing included file 'cpu_params.vh'.
+Back to file 'cpu3.sv'.
+Parsing design file 'alu.sv'
+Parsing included file 'common.vh'.
+Back to file 'alu.sv'.
+Parsing design file 'pipe_ex_mem.sv'
+Parsing design file 'top_cpu3.sv'
+Parsing design file 'pc.sv'
+Parsing design file 'pipe_mem_wb.sv'
+Parsing design file 'equality.sv'
+Parsing design file 'pipe_id_ex.sv'
+Parsing design file 'memory.sv'
+Parsing included file 'memory_params.vh'.
+Parsing included file 'memory_defines.vh'.
+Back to file 'memory_params.vh'.
+Back to file 'memory.sv'.
+Top Level Modules:
+       top_cpu3
+TimeScale is 1 ps / 1 ps
+Starting vcs inline pass...
+
+1 module and 0 UDP read.
+recompiling module top_cpu3
+make[1]: Entering directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework07/csrc'
+make[1]: Leaving directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework07/csrc'
+make[1]: Entering directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework07/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_cpu3 ]; then chmod a-x ../simv_cpu3; fi
+gcc  -o ../simv_cpu3      -Wl,--no-as-needed -rdynamic  -Wl,-rpath='$ORIGIN'/simv_cpu3.daidir -Wl,-rpath=./simv_cpu3.daidir -Wl,-rpath=/usr/local/synopsys/vcs_2022.06/linux64/lib -L/usr/local/synopsys/vcs_2022.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _1103587_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_save_restore_new.o /usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv_cpu3 up to date
+make[1]: Leaving directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework07/csrc'
+CPU time: .543 seconds to compile + .302 seconds to elab + .330 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

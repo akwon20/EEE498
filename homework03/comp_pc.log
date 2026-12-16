@@ -1,0 +1,48 @@
+
+Warning-[LNX_OS_VERUN] Unsupported Linux version
+  Linux version 'Rocky Linux release 8.10 (Green Obsidian)' is not supported 
+  on 'x86_64' officially, assuming linux compatibility by default. Set 
+  VCS_ARCH_OVERRIDE to linux or suse32 to override.
+  Please refer to release notes for information on supported platforms.
+
+*** Using loader gcc instead of cc ...
+                         Chronologic VCS (TM)
+      Version T-2022.06-SP2-1_Full64 -- Mon Sep 28 01:02:03 2026
+
+                    Copyright (c) 1991 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'top_pc.sv'
+Parsing included file 'common.vh'.
+Back to file 'top_pc.sv'.
+Parsing design file 'pc.sv'
+Top Level Modules:
+       top_pc
+TimeScale is 1 ps / 1 ps
+Starting vcs inline pass...
+
+1 module and 0 UDP read.
+recompiling module top_pc
+make[1]: Entering directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/csrc'
+make[1]: Leaving directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/csrc'
+make[1]: Entering directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_pc ]; then chmod a-x ../simv_pc; fi
+gcc  -o ../simv_pc      -Wl,--no-as-needed -rdynamic  -Wl,-rpath='$ORIGIN'/simv_pc.daidir -Wl,-rpath=./simv_pc.daidir -Wl,-rpath=/usr/local/synopsys/vcs_2022.06/linux64/lib -L/usr/local/synopsys/vcs_2022.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _574110_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_save_restore_new.o /usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv_pc up to date
+make[1]: Leaving directory '/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/csrc'
+CPU time: .615 seconds to compile + .344 seconds to elab + 3.396 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

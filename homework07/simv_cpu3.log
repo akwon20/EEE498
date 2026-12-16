@@ -1,0 +1,76 @@
+Command: /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework07/./simv_cpu3 -l .log +vpdbufsize+500 +vpdfileswitchsize+5000 +vcs+lic+wait +vpdports +SAIF -l simv_cpu3.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-1_Full64; Runtime version T-2022.06-SP2-1_Full64;  Oct 31 16:40 2026
+memory index           0 is 20080001
+memory index           1 is 00000020
+memory index           2 is 00000020
+memory index           3 is 00000020
+memory index           4 is 00000020
+data memory index           0 is 00000000
+data memory index           1 is 00000000
+data memory index           2 is 00000000
+data memory index           3 is 00000000
+data memory index           4 is 00000000
+d_memory base = 40000000
+instruction reg is 00000020
+ADD called
+ADD called
+instruction reg is 20080001
+ADDI called
+instruction reg is 00000020
+ADD called
+instruction reg is 20090002
+ADDI called
+instruction reg is 00000020
+ADD called
+instruction reg is 01095020
+ADD called
+ADD called
+instruction reg is 00000020
+ADD called
+ADD called
+instruction reg is fc000000
+HALT called
+PASS: no illegal instruction @ HALT
+$finish called from file "top_cpu3.sv", line 89.
+regfile           0 is 00000000
+regfile           1 is 00000000
+regfile           2 is 00000000
+regfile           3 is 00000000
+regfile           4 is 00000000
+regfile           5 is 00000000
+regfile           6 is 00000000
+regfile           7 is 00000000
+regfile           8 is 00000001
+regfile           9 is 00000002
+regfile          10 is 00000003
+regfile          11 is 00000000
+regfile          12 is 00000000
+regfile          13 is 00000000
+regfile          14 is 00000000
+regfile          15 is 00000000
+regfile          16 is 00000000
+regfile          17 is 00000000
+regfile          18 is 00000000
+regfile          19 is 00000000
+regfile          20 is 00000000
+regfile          21 is 00000000
+regfile          22 is 00000000
+regfile          23 is 00000000
+regfile          24 is 00000000
+regfile          25 is 00000000
+regfile          26 is 00000000
+regfile          27 is 00000000
+regfile          28 is 00000000
+regfile          29 is 00000000
+regfile          30 is 00000000
+regfile          31 is 00000000
+OK: reg[$8] = 00000001
+OK: reg[$9] = 00000002
+OK: reg[$10] = 00000003
+$finish at simulation time                  330
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 330 ps
+CPU Time:      0.260 seconds;       Data structure size:   0.1Mb
+Sat Oct 31 16:40:28 2026

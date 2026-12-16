@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1793489915.279432337, "rt":12.16, "ut":0.29, "st":0.20}}
+{"vcselab":{"timestamp_begin":1793489927.503044712, "rt":5.20, "ut":0.21, "st":0.07}}
+{"link":{"timestamp_begin":1793489932.899709851, "rt":4.74, "ut":0.12, "st":0.12}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1793489914.466852100}
+{"VCS_COMP_START_TIME": 1793489914.466852100}
+{"VCS_COMP_END_TIME": 1793489942.586607908}
+{"VCS_USER_OPTIONS": "+lint=PCWM +lint=UV +lint=IRIMW +lint=FIAAS +lint=CAWM-L +lint=ERASM-L +warn=all -sverilog +vcs+lic+wait +libext+.v -full64 +v2k -timescale=1ps/1ps -LDFLAGS -Wl,--no-as-needed -debug_access+all -kdb -ld gcc -top top_cpu3 -o simv_cpu3 regfile.sv instr_reg.sv cpu3.sv alu.sv pipe_ex_mem.sv top_cpu3.sv pc.sv pipe_mem_wb.sv equality.sv pipe_id_ex.sv memory.sv"}
+{"vcs1": {"peak_mem": 530508}}
+{"stitch_vcselab": {"peak_mem": 243440}}

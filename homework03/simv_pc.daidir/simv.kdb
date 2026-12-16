@@ -1,0 +1,22 @@
+rc file Version 1.0
+
+[Design]
+COMPILE_PATH=/afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03
+VCS_HOME=/usr/local/synopsys/vcs_2022.06/
+VERDI_HOME=/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1/
+SystemC=FALSE
+UUM=FALSE
+KDB=TRUE
+USE_NOVAS_HOME=FALSE
+COSIM=FALSE
+TOP=top_pc 
+OPTION=-ssv -ssy 
+ELAB_OPTION=-ssv -ssy 
+ELAB=TRUE
+SIMV_WRAPPER=FALSE
+[vcs]
+RUN_ELABCOM=unset TURBO_LOG_DIR ;\rm -rf /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/elabcomLog ;/usr/local/synopsys/vcs_2022.06//linux64/bin/elabcom -logdir /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/elabcomLog  -simvdaidir /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir  -lib /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/work  -saveLevel  -elab /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/kdb -simflow -simdir /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/kdb_libs -topfile /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/.elabcomTopFile -ssv -ssy  -Lf work +disable_message+C00380+C00381 +disable_message+C00388+C00389  >& /dev/null  && echo Success >& /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/.elabcomReport || echo Fail >& /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/.elabcomReport; \rm -rf /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/work.lib++ /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework03/simv_pc.daidir/kdb_libs/ 
+
+[Value]
+WREALX=ffff534e50535f58
+WREALZ=ffff534e50535f5a

@@ -1,0 +1,43 @@
+`include "regfile_params.vh"
+
+// the register file - 2 read, 1 write
+module regfile
+  #(
+   parameter WORDS=32,                  // default number of words
+   parameter BITS=32,                   // default number of bits per word
+   parameter ADDR_LEFT=$clog2(WORDS)-1, // log base 2 of the number of words
+                                        // which is # of bits needed to address
+                                        // the memory for read and write
+   parameter BYTES=BITS/8               // number of bytes
+   )
+   (
+
+   output [BITS-1:0] r1_data,          // read value 1
+   output [BITS-1:0] r2_data,          // read value 2
+
+   input                clk,           // system clock
+   input                rst_,          // system reset
+   input                rw_,           // read=1, write=0
+   input  [BITS-1:0]    wdata,         // data to write
+   input  [ADDR_LEFT:0] waddr,         // write address
+   input  [ADDR_LEFT:0] r1_addr,       // read address 1
+   input  [ADDR_LEFT:0] r2_addr,       // read address 2
+   input  [BYTES-1:0]   byte_en        // byte enables
+   );
+
+   localparam [ADDR_LEFT:0] ADDR_ZERO = { ( ADDR_LEFT + 1 ) { 1'b0 } };
+
+   reg [BITS-1:0] mem[0:WORDS-1]; // default creates 32 32-bit words
+
+   // todo: your work goes here
+   // Initialize the regfile
+   always @ ( posedge clk or negedge rst_ )
+   begin
+	   if ( !rst_ )
+	   begin
+		   for ( integer index = 0 ; index < WORDS ; index++ )
+			   mem[index] <= { BITS { 1'b0 } };
+	   end
+   end
+
+endmodule

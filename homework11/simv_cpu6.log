@@ -1,0 +1,265 @@
+Command: /afs/asu.edu/users/a/s/k/askwon/eee498sdm/homework11/./simv_cpu6 -l .log +vpdbufsize+500 +vpdfileswitchsize+5000 +vcs+lic+wait +vpdports +SAIF -l simv_cpu6.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-1_Full64; Runtime version T-2022.06-SP2-1_Full64;  Dec  8 13:57 2026
+memory index           0 is 20080001
+memory index           1 is 20090224
+memory index           2 is 00085033
+memory index           3 is 00095833
+memory index           4 is fc000000
+data memory index           0 is 00000000
+data memory index           1 is 00000000
+data memory index           2 is 00000000
+data memory index           3 is 00000000
+data memory index           4 is 00000000
+d_memory base = 40000000
+Cache State: IDLE
+instruction reg is 00000020
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache State: IDLE
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache stalled: squashing
+Cache State: LOAD
+Cache stalled: squashing
+val_mem: 00000000
+tag_mem: '{'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+data_mem: '{'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+instruction reg is 20080001
+opcode: 08
+rs: 00
+rt: 08
+rd: 00
+shamt: 00
+imm: 0001
+funct: 00
+ADDI called
+Cache State: IDLE
+Cache stalled: squashing
+Cache State: LOAD
+instruction reg is 00000020
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache stalled: squashing
+val_mem: 00000001
+tag_mem: '{'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+data_mem: '{'h20080001, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+instruction reg is 20090224
+opcode: 08
+rs: 00
+rt: 09
+rd: 00
+shamt: 08
+imm: 0224
+funct: 00
+ADDI called
+Cache State: IDLE
+Cache stalled: squashing
+Cache State: LOAD
+instruction reg is 00000020
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache stalled: squashing
+val_mem: 00000011
+tag_mem: '{'h0, 'h1, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+data_mem: '{'h20080001, 'h20090224, 'h0, 'h0, 'h0, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+instruction reg is 00085033
+opcode: 00
+rs: 00
+rt: 08
+rd: 0a
+shamt: 00
+funct: 33
+BSWP called
+Cache State: IDLE
+opcode: 00
+rs: 00
+rt: 08
+rd: 0a
+shamt: 00
+funct: 33
+BSWP called
+Cache stalled: squashing
+Cache State: LOAD
+instruction reg is 00000020
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache stalled: squashing
+val_mem: 00000111
+tag_mem: '{'h0, 'h1, 'h2, 'h0, 'h0, 'h0, 'h0, 'h0} 
+data_mem: '{'h20080001, 'h20090224, 'h85033, 'h0, 'h0, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+instruction reg is 00095833
+opcode: 00
+rs: 00
+rt: 09
+rd: 0b
+shamt: 00
+funct: 33
+BSWP called
+Cache State: IDLE
+opcode: 00
+rs: 00
+rt: 09
+rd: 0b
+shamt: 00
+funct: 33
+BSWP called
+Cache stalled: squashing
+Cache State: LOAD
+instruction reg is 00000020
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+opcode: 00
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+funct: 20
+ADD called
+Cache stalled: squashing
+val_mem: 00001111
+tag_mem: '{'h0, 'h1, 'h2, 'h3, 'h0, 'h0, 'h0, 'h0} 
+data_mem: '{'h20080001, 'h20090224, 'h85033, 'h95833, 'h0, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+instruction reg is fc000000
+opcode: 3f
+rs: 00
+rt: 00
+rd: 00
+shamt: 00
+imm: 0000
+funct: 00
+HALT called
+Cache State: IDLE
+Cache State: LOAD
+val_mem: 00011111
+tag_mem: '{'h0, 'h1, 'h2, 'h3, 'h4, 'h0, 'h0, 'h0} 
+data_mem: '{'h20080001, 'h20090224, 'h85033, 'h95833, 'hfc000000, 'h0, 'h0, 'h0} 
+Cache State: IDLE
+Cache State: IDLE
+Cache State: IDLE
+PASS: no illegal instruction @ HALT
+$finish called from file "top_cpu6.sv", line 141.
+regfile           0 is 00000000
+regfile           1 is 00000000
+regfile           2 is 00000000
+regfile           3 is 00000000
+regfile           4 is 00000000
+regfile           5 is 00000000
+regfile           6 is 00000000
+regfile           7 is 00000000
+regfile           8 is 00000001
+regfile           9 is 00000224
+regfile          10 is 01000000
+regfile          11 is 24020000
+regfile          12 is 00000000
+regfile          13 is 00000000
+regfile          14 is 00000000
+regfile          15 is 00000000
+regfile          16 is 00000000
+regfile          17 is 00000000
+regfile          18 is 00000000
+regfile          19 is 00000000
+regfile          20 is 00000000
+regfile          21 is 00000000
+regfile          22 is 00000000
+regfile          23 is 00000000
+regfile          24 is 00000000
+regfile          25 is 00000000
+regfile          26 is 00000000
+regfile          27 is 00000000
+regfile          28 is 00000000
+regfile          29 is 00000000
+regfile          30 is 00000000
+regfile          31 is 00000000
+data memory index           0 is 00000000
+data memory index           1 is 00000000
+data memory index           2 is 00000000
+data memory index           3 is 00000000
+data memory index           4 is 00000000
+data memory index           5 is 00000000
+data memory index           6 is 00000000
+data memory index           7 is 00000000
+data memory index           8 is 00000000
+data memory index           9 is 00000000
+data memory index          10 is 00000000
+data memory index          11 is 00000000
+data memory index          12 is 00000000
+data memory index          13 is 00000000
+data memory index          14 is 00000000
+data memory index          15 is 00000000
+data memory index          16 is 00000000
+data memory index          17 is 00000000
+data memory index          18 is 00000000
+data memory index          19 is 00000000
+data memory index          20 is 00000000
+data memory index          21 is 00000000
+data memory index          22 is 00000000
+data memory index          23 is 00000000
+data memory index          24 is 00000000
+data memory index          25 is 00000000
+data memory index          26 is 00000000
+data memory index          27 is 00000000
+data memory index          28 is 00000000
+data memory index          29 is 00000000
+data memory index          30 is 00000000
+data memory index          31 is 00000000
+OK: reg[$8] = 00000001
+OK: reg[$9] = 00000224
+OK: reg[$10] = 01000000
+OK: reg[$11] = 24020000
+Hit count:           6
+Miss count:           6
+Replacement count:           0
+$finish at simulation time                  370
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 370 ps
+CPU Time:      0.290 seconds;       Data structure size:   0.1Mb
+Tue Dec  8 13:57:23 2026

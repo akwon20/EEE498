@@ -1,0 +1,128 @@
+0
+49
++itf+/usr/local/synopsys/vcs_2022.06/linux64/lib/vcsdp_lite.tab
++libext+.v
++lint=CAWM-L
++lint=ERASM-L
++lint=FIAAS
++lint=IRIMW
++lint=PCWM
++lint=UV
++v2k
++vcs+lic+wait
++vcsd1
++vpi
++warn=all
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/usr/local/synopsys/vcs_2022.06/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -Wl,--no-as-needed -rdynamic
+-Mloader=gcc
+-Mobjects= /usr/local/synopsys/vcs_2022.06/linux64/lib/libvirsim.so /usr/local/synopsys/vcs_2022.06/linux64/lib/liberrorinf.so /usr/local/synopsys/vcs_2022.06/linux64/lib/libsnpsmalloc.so /usr/local/synopsys/vcs_2022.06/linux64/lib/libvfs.so
+-Mout=simv_pc
+-Msaverestoreobj=/usr/local/synopsys/vcs_2022.06/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/pli.a -ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/usr/local/synopsys/vcs_2022.06/include
+-Mxllcflags=
+-P
+-Xufe=2steps
+-debug_access+all
+-fsdb
+-full64
+-gen_obj
+-kdb
+-o simv_pc
+-picarchive
+-sverilog
+-timescale=1ps/1ps
+-top
+/usr/local/synopsys/vcs_2022.06/linux64/bin/vcs1
+top_pc
+simv_pc
+/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/verdi.tab
+top_pc.sv
+pc.sv
+61
+XDG_SESSION_ID=9894
+XDG_RUNTIME_DIR=/run/user/2419321
+VSCODE_NONCE=136c8a85-78a3-4cbd-a37e-ca04486e5a92
+VSCODE_IPC_HOOK_CLI=/run/user/2419321/vscode-ipc-2e09e40d-d583-43b0-8ec7-254e9a2aa21a.sock
+VSCODE_GIT_IPC_HANDLE=/run/user/2419321/vscode-git-36be70b4fa.sock
+VSCODE_GIT_ASKPASS_NODE=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/server/node
+VSCODE_GIT_ASKPASS_MAIN=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VMR_MODE_FLAG=64
+VERDI_HOME=/usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1/
+VENDOR=unknown
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_HOME=/usr/local/synopsys/vcs_2022.06/
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/usr/local/synopsys/vcs_2022.06/linux64
+TERM_PROGRAM_VERSION=1.139.1
+TERM_PROGRAM=vscode
+SYNOPSYS=/usr/local/synopsys/starrc_2015.06/linux64/syn/
+STROOT=/usr/local/synopsys/sentaurus_2022.12/sentaurus/U-2022.12-SP1
+SSH_CONNECTION=146.74.94.116 34469 149.169.31.8 22
+SSH_CLIENT=146.74.94.116 34469 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW=1
+SNPS_VCS_CLANG_PATH=/usr/local/synopsys/vcs_2022.06//linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SIM_ENGINE=synopsys
+SIMUCAD_LICENSE_FILE=27050@enlicense7.eas.asu.edu
+SFLM_FLEXLM=1
+SELINUX_USE_CURRENT_RANGE=
+SELINUX_ROLE_REQUESTED=
+SELINUX_LEVEL_REQUESTED=
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+OVA_UUM=0
+OS_LDFLAGS=
+OSTYPE=linux
+MGLS_LICENSE_FILE=1717@enlicense4.eas.asu.edu
+MFLAGS=
+MAKE_TERMOUT=/dev/pts/15
+MAKE_TERMERR=/dev/pts/15
+MAKELEVEL=1
+MAKEFLAGS=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+KRB5CCNAME=KEYRING:persistent:2419321
+HPEESOF_DIR=/usr/local/agilent/ADS2016_01
+HOSTTYPE=x86_64-linux
+GROUP=askwon
+GIT_ASKPASS=/afs/asu.edu/users/a/s/k/askwon/.vscode-server/cli/servers/Stable-04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/server/extensions/git/dist/askpass.sh
+DEBUGINFOD_URLS=https://debuginfod.centos.org/
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/2419321/bus
+COLORTERM=truecolor
+ANSOFTHOME=/usr/local/AnsysEM/AnsysEM15.0
+AGILEESOFD_LICENSE_FILE=28000@enlicense7.eas.asu.edu
+ADS_DIR=/usr/local/agilent/ADS2016_01
+0
+0
+5
+1787610209 common.vh
+1790582519 pc.sv
+1790581042 top_pc.sv
+1673520352 /usr/local/synopsys/verdi_2022.06/verdi/T-2022.06-SP2-1//share/PLI/VCS/LINUX64/verdi.tab
+1674705950 /usr/local/synopsys/vcs_2022.06/linux64/lib/vcsdp_lite.tab
+4
+1674707991 /usr/local/synopsys/vcs_2022.06/linux64/lib/libvirsim.so
+1674707009 /usr/local/synopsys/vcs_2022.06/linux64/lib/liberrorinf.so
+1674706922 /usr/local/synopsys/vcs_2022.06/linux64/lib/libsnpsmalloc.so
+1674707006 /usr/local/synopsys/vcs_2022.06/linux64/lib/libvfs.so
+1790582841 simv_pc.daidir
+-1 partitionlib
