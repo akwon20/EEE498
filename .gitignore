@@ -1,3 +1,6 @@
 *.vcd
 *.tgz
 *.json
+*.log
+
+*.DS_Store
